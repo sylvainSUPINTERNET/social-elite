@@ -91,6 +91,10 @@ Loaded from `tui/.env`, then from `.env` at the repo root (both gitignored):
 |---|---|
 | `ENCRYPTION_KEY` | **Required.** Fernet key used to encrypt sensitive columns (`connections.refresh_token`). |
 | `DATABASE_URL` | Optional. Defaults to local SQLite. |
+| `GOOGLE_CLIENT_SECRET_FILE` | Optional. Google OAuth client JSON. Defaults to `client_secret_*.json` at the repo root (`social-elite/`, not `tui/`). |
+| `OAUTH_URL_YTB` | Optional. YouTube consent URL (see [Providers](#providers)). |
+| `SOCIAL_ELITE_ACCOUNT` | Optional. Account to use, overrides the current account. |
+| `SOCIAL_ELITE_CONFIG_DIR` | Optional. Folder of the per-user config file. |
 
 Generate a key:
 
